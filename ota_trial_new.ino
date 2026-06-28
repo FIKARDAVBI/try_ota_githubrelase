@@ -12,7 +12,7 @@ static constexpr const char* WIFI_PASSWORD = "AOT451123";
 // Example:
 // https://github.com/your-user/your-repo/releases/latest/download/firmware.bin
 static constexpr const char* OTA_FIRMWARE_URL =
-    "https://github.com/OWNER/REPO/releases/latest/download/firmware.bin";
+    "https://github.com/FIKARDAVBI/try_ota_githubrelase/releases/latest/download/firmware.bin";
 
 static constexpr uint32_t WIFI_CONNECT_TIMEOUT_MS = 20000;
 static constexpr uint32_t SERIAL_BAUD = 115200;
